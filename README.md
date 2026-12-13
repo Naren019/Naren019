@@ -1,11 +1,19 @@
 👋 Hi, I'm **Naren Javalakar**
+
 🔐 Information Security Consultant | Application Security | Cybersecurity Research
+
 💼 Currently working in Application Security, focusing on VAPT, Web Application Security, API Security, and Source Code Review.
+
 🛡️ Interested in OWASP Top 10, Vulnerability Assessment, Penetration Testing, Secure Code Analysis, and AI/LLM Security.
+
 🤖 Exploring the intersection of Cybersecurity, Machine Learning, and Artificial Intelligence.
+
 🔬 Research Background: Developed ChatNVD, an LLM-powered vulnerability assessment tool leveraging NVD, MITRE CVE, and ExploitDB.
+
 📚 Continuously learning, researching, and exploring emerging cybersecurity technologies.
+
 🤝 Open to collaborating with cybersecurity professionals, researchers, and developers.
+
 📫 Email: narendwd19@gmail.com
 
 <!---
